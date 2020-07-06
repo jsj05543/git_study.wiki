@@ -3,12 +3,16 @@
 * ソース例
 
 
-      import numpy as np 
-      import matplotlib.pyplot as plt 
+      # matplotlibを利用する
+      import matplotlib.pyplot as plt
+      import matplotlib.style
+      # 利用するグラフのスタイルを指定　ggplot
+      matplotlib.style.use('ggplot')
       # 折れ線グラフを出力 
       left = np.array([1, 2, 3, 4, 5]) 
       height = np.array([100, 300, 200, 500, 400]) 
       plt.plot(left, height)
+
       
 * 結果
 
