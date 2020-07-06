@@ -2,7 +2,7 @@
 * メソッド：matplotlib.pyplot.plot
 * ソース例
 
-      ```
+
       import numpy as np 
       import matplotlib.pyplot as plt 
       # 折れ線グラフを出力 
@@ -10,7 +10,7 @@
       height = np.array([100, 300, 200, 500, 400]) 
       plt.plot(left, height)
       
-      ```
+
 
 
 
