@@ -1,4 +1,4 @@
-## 1. 折れ線グラフ
+## 1. [折れ線グラフ](https://pythondatascience.plavox.info/matplotlib/%E6%8A%98%E3%82%8C%E7%B7%9A%E3%82%B0%E3%83%A9%E3%83%95)
 * メソッド：matplotlib.pyplot.plot
 
 | 引数|	説明|
