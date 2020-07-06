@@ -1,13 +1,14 @@
 ## 1. [折れ線グラフ](https://pythondatascience.plavox.info/matplotlib/%E6%8A%98%E3%82%8C%E7%B7%9A%E3%82%B0%E3%83%A9%E3%83%95)
 * メソッド：matplotlib.pyplot.plot
 * ソース例
+
       ```
 　　　import numpy as np 
-      `import matplotlib.pyplot as plt `
-      `# 折れ線グラフを出力 `
-      `left = np.array([1, 2, 3, 4, 5]) `
-      `height = np.array([100, 300, 200, 500, 400]) `
-      `plt.plot(left, height)
+      import matplotlib.pyplot as plt 
+      # 折れ線グラフを出力 
+      left = np.array([1, 2, 3, 4, 5]) 
+      height = np.array([100, 300, 200, 500, 400]) 
+      plt.plot(left, height)
 　　　```
 
 
