@@ -11,6 +11,5 @@
 |markeredgecolor|	マーカーの枠線の色|
 |markerfacecolor|	マーカーの塗りつぶしの色|
 |markerfacecoloralt|	マーカーの塗りつぶしの色  (デフォルト値: ‘none’)|
-|fillstyle|	マーカーの塗りつぶしのスタイル。‘full’ (全体), ‘left’ (左半分), ‘right’ (右半分), ‘bottom’ (下半分), ‘top’ (上半分), ‘none’ (塗りつぶしなし) か 
-               ら選択。|
+|fillstyle|	マーカーの塗りつぶしのスタイル。‘full’ (全体), ‘left’ (左半分), ‘right’ (右半分), ‘bottom’ (下半分), ‘top’ (上半分), ‘none’ (塗りつぶしなし) |
 |antialiased|	アンチエイリアス (線を滑らかに描画する処理) を適用するかどうか。False または True から選択。|
