@@ -12,7 +12,7 @@
       
 * 結果
 
-http://pythondatascience.plavox.info/wp-content/uploads/2016/06/line1.png
+![折れ線グラフ](http://pythondatascience.plavox.info/wp-content/uploads/2016/06/line1.png)
 
 | 引数|	説明|
 |:---|:---|
