@@ -10,10 +10,9 @@
       height = np.array([100, 300, 200, 500, 400]) 
       plt.plot(left, height)
       
+* 結果
 
-
-
-
+http://pythondatascience.plavox.info/wp-content/uploads/2016/06/line1.png
 
 | 引数|	説明|
 |:---|:---|
