@@ -1,7 +1,11 @@
 | No| |グラフ名|メソッド引数|説明|
 |:---:|:---:|:---|:---|:---|
 | 01 |折れ線グラフ|matplotlib.pyplot.plot|xdata (必須)	|X 軸方向の数値|
-|	　　　　　　　　　　　ydata (必須)	|Y 軸方向の数値
+|　　|　　　　　　|　　　　　　　　　　　　|ydata (必須)	|Y 軸方向の数値|
+
+
+
+
 		　　　　　　　　　　　　　|linewidth	|線の太さ|
 		　　　　　　　　　　　　　|linestyle	|線のスタイル。‘solid’ (実線), ‘dashed’ (破線), ‘dashdot’ (破線&点線), ‘dotted’ (点線) から指定。
 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　(デフォルト値:”solid”)|
