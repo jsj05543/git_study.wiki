@@ -1,6 +1,6 @@
 | No| |グラフ名|メソッド引数|説明|
 |:---:|:---:|:---|:---|:---|
-|\2. 01 |折れ線グラフ|matplotlib.pyplot.plot|xdata (必須)	|X 軸方向の数値|
+|/2. 01 |折れ線グラフ|matplotlib.pyplot.plot|xdata (必須)	|X 軸方向の数値|
                                            |ydata (必須)	|Y 軸方向の数値|
 
 
