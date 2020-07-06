@@ -1,4 +1,4 @@
-1. 折れ線グラフ
+## 1. 折れ線グラフ
 * メソッド：matplotlib.pyplot.plot
 
 | 引数|	説明|
@@ -17,6 +17,8 @@
 |fillstyle|	マーカーの塗りつぶしのスタイル。‘full’ (全体), ‘left’ (左半分), ‘right’ (右半分), ‘bottom’ (下半分), ‘top’ (上半分), ‘none’ (塗りつぶしなし) |
 |antialiased|	アンチエイリアス (線を滑らかに描画する処理) を適用するかどうか。False または True から選択。|
 
+## 2. 散布図
+* メソッド：matplotlib.pyplot.scatter
 
 |引数	|説明|
 |:---|:---|
@@ -30,6 +32,9 @@
 |alpha|	透明度。0(透明)～1(不透明)の間の数値を指定。|
 |linewidths	|線の太さ。|
 |edgecolors|	線の色。|
+
+## 3. 棒グラフ
+* メソッド：matplotlib.pyplot.bar
 
 	
 |引数|	説明|
@@ -49,6 +54,8 @@
 |align|	棒の位置。’edge’ (垂直方向の場合:左端, 水平方向の場合:下端) または ‘center’ (中央)を指定。 (デフォルト値: ‘edge’ )|
 |log|	True に設定すると、対数目盛で出力します。 (デフォルト値: False)|
 
+## 4. ヒストグラム
+* メソッド：matplotlib.pyplot.hist
 	
 |引数|	説明|
 |:---|:---|
@@ -67,6 +74,8 @@
 |label|	凡例を載せる際に使用します。|
 |stacked|	True に設定すると積み上げヒストグラムで出力します。False に設定すると、横に並べて出力します。|
 
+## 5. 円グラフ
+* メソッド：matplotlib.pyplot.pie 
 
 |引数|	説明|
 |:---|:---|
